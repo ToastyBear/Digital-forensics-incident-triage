@@ -26,8 +26,8 @@ flowchart TD
 | Case / Module | Focus Area | Tools & Standards |
 | :--- | :--- | :--- |
 | **[01 - Host Persistence & Registry Forensics]()** | Windows `Run` / `RunOnce` autorun keys, rogue services, scheduled tasks, and event log correlation | Autopsy, Windows Event Logs, Registry Explorer |
-| **[02 - Network Configuration & PCAP Triage]()** | Extracting historical IP/DHCP/DNS artifacts from disk images and reconstructing file transfers/C2 traffic from `PCAP` captures | Autopsy, NetworkMiner, Wireshark |
-| **[03 - Acquisition Standards & Payload Analysis]()** | Order-of-volatility imaging, full-disk encryption handling, `SHA-256` verification, and XOR/base64 payload decoding | ISO/IEC 27037/27041/27042, `xortool`, Linux CLI |
+| **[02 - Network Configuration & PCAP Triage](./02-network-pcap-forensics/README.md)** | Extracting historical IP/DHCP/DNS artifacts from disk images and reconstructing file transfers/C2 traffic from `PCAP` captures | Autopsy, NetworkMiner, Wireshark |
+| **[03 - Acquisition Standards & Payload Analysis](./03-acquisition-and-deobfuscation/README.md)** | Order-of-volatility imaging, full-disk encryption handling, `SHA-256` verification, and XOR/base64 payload decoding | ISO/IEC 27037/27041/27042, `xortool`, Linux CLI |
 
 ---
 
